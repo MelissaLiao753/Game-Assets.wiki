@@ -48,4 +48,14 @@ My end users are teens (13-19) who are looking for a casual narrative driven fan
 
 >I will address this by making sure that any textures/images that I import that are free to use. I will know this by searching the website the image comes from and avoid any images that don't say that it's explicitly free to use. Another thing I will do is to avoid copying large features from major companies such as Super Mario. This means I'll look at a variety of pictures of different designs, and not heavily reference one thing for my chest design.
 
+## Decomposed Tasks
+Below are the tasks I have Decomposed for my Project:
+
+|      **👍 MUSTS**          |      🤌 **SHOULDS**           |          🤞 **COULDS**           |
+|:---------------------------:|:-----------------------------:|:---------------------------------:|
+|    Lid & Storage/base       |     Metal Detailing           |     Subtle Lid swinging           |
+| Rigging for Opening/Closing |  Sound effects in animation   |     Lid shaking before opening    |
+|          Texture            |  Animation easing in and out  |            Subtle glow            |
+|          Animation          |                               |
+|          Lock               |                               |
 
