@@ -55,7 +55,7 @@ Below are the tasks I have Decomposed for my Project:
 |:---------------------------:|:-----------------------------:|:---------------------------------:|
 |    Lid & Storage/base       |     Metal Detailing           |     Subtle Lid swinging           |
 | Rigging for Opening/Closing |  Sound effects in animation   |     Lid shaking before opening    |
-|          Texture            |  Animation easing in and out  |            Subtle glow            |
-|          Animation          |                               |
+|          Texture            |  Animation                    |            Subtle glow            |
+|                             |                               |
 |          Lock               |                               |
 
