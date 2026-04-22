@@ -1,5 +1,5 @@
 ## Overview
-I will be making a fantasy chest that includes some lighter colors because my end users are teens who like a whimsical, casual experience to separate themselves momentarily from the real world.
+I will be making a fantasy chest that includes some lighter colors because my end users are teens who like a whimsical, royal themed, casual experience to separate themselves momentarily from the real world.
 For this project, I have approximately 2-3 weeks to complete the model. 
 The tasks I will have include modelling, texturing, and rigging.
 
@@ -53,9 +53,9 @@ Below are the tasks I have Decomposed for my Project:
 
 |      **👍 MUSTS**          |      🤌 **SHOULDS**           |          🤞 **COULDS**           |
 |:---------------------------:|:-----------------------------:|:---------------------------------:|
-|    Lid & Storage/base       |     Metal Detailing           |     Subtle Lid swinging           |
-| Rigging for Opening/Closing |  Sound effects in animation   |     Lid shaking before opening    |
-|          Texture            |  Animation                    |            Subtle glow            |
-|                             |                               |
-|          Lock               |                               |
+|  Model Lid & Storage/base   |     Metal Detailing           |     Subtle Lid swinging           |
+| Rigging for Opening/Closing of the chest |  Sound effects in animation   |     Lid shaking before opening    |
+| Texturing the chest model   |  Animation of the chest using the rig    |  Subtle glow when chest is opened |
+|                             |    Organic modelling add on to the chest    | Sound effects during the animation from the movements of the chest |
+|                             |    Organic rigging for the chest       |
 
