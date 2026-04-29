@@ -14,16 +14,16 @@ My end users are teens (13-19) who are looking for a casual narrative driven fan
     - Gold colored Lock that includes a pink gem that glows faintly.
     - Armature to open and close the lid
     - Strips of metal lining over the top of the lid (2 near both end sides of the lid)
-    - Wooden texture for the lid.
-- Engaging animation
-    - 4 second animation with automatic in-and-out transition
-    - Chest lid shaking slightly before opening
-    - Chest lid gently rocking back and forth after being opened.
+    - Metallic texture for lid.
+- Chest bottom
+    - Feet at the bottom of the chest to protect it from the ground
+    - Metal strips in the same position as the lid. 
+    - Curved gold details in the front of chest.
 - Fantasy Style
-    - White/Pink glow from inside the chest
-    - Fantasy sound effects
-    - Amulet levitating inside the chest
-    - Unusual engravings on the chest that are 4mm deep.
+    - Extremely shiny gems/metal.
+    - Elegant colors such as royal blue, cream white, gold. No dull colors.
+    - Unrealistic design (a design that couldn't appear in real life). E.g Angel wings poking out from the chest. Or tongue/teeth inside the chest.
+    - Use of strange triangular/rectangular patterns on the chest, around 2-3 centimeters thick.
 
 
 ## Implications
@@ -31,7 +31,7 @@ My end users are teens (13-19) who are looking for a casual narrative driven fan
 ### Aesthetics
 >Aesthetics is the overall look of my chest, and includes things such as the colors, textures, and shapes of my design. Effective designs that are aesthetically pleasing have some harmony, balance, contrast. Bad designs could has clashing colors, random textures, and multiple vastly different styles. Aesthetics important in my project because it is what players will be looking at when playing your game. People will avoid a game if the designs are unpleasing to look at because they'll feel uncomfortable or experience eye strain.
 
->I will address this by making sure that my colors are harmonious, meaning that I'll make use of common contrasting colors and colors near each other on the color wheel. For example, blue and orange (for contrasting colors), and purple, pink, and blue for analogous colors. Which means that I'll still be able to have eye-catching colors without making the player feel uncomfortable and achieve a sense of harmony and balance within my chest design. I'll make sure that my textures remain the same for the chest box and the lid, and use less than 3 different textures in order to not have a disjointed look to my design.
+>I will address this by making sure that my colors are harmonious, meaning that I'll make use of common contrasting colors and colors near each other on the color wheel. For example, blue and orange (for contrasting colors), and purple, pink, and blue for analogous colors. Which means that I'll still be able to have eye-catching colors without making the player feel uncomfortable and achieve a sense of harmony and balance within my chest design. I'll aim for a color palette that is whimsical and royal by using colors such as dark blue, gold, and cream colors. I'll make sure that my textures remain the same for the chest box and the lid, and use less than 3 different textures in order to not have a disjointed look to my design.
 
 ### Functionality
 >Functionality is the ability for something to work as intended. In this case, it means that the player of the game will be able to use the chest as designed. This includes the chest to open and close. An example of a chest having bad functionality is that it doesn't open or the player is unable to collect the item from the chest. Or if the chest is a mimic, not being able to hit or attack the creature is an example of bad functionality, as the player can't interact with the design. Taking functionality into consideration important in my project because a game is not a game if nothing works as intended. You can't play a game if your hitbox doesn't work, or if you can't interact with any items or NPC's. If a game doesn't work, nobody would play it because there would be no game to play.
